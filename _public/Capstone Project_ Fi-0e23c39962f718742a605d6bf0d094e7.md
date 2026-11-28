@@ -16,6 +16,27 @@ Unlike the Long Bond basket we studied previously, the 10-Year contract has narr
 6. **Demonstrate Alternative Bonds:** Determine the yield to maturity, duration, and convexity for the three bonds with the lowest Net Basis.
 
 ---
+:::{admonition} 🎯 Learning Objectives
+:class: tip
+
+By the end of this capstone project, you will be able to:
+
+**Data Acquisition & Preparation**
+* **Apply** Identify CBOT 10-Year Treasury Note (ZN) bonds from FEDInvest dataset.
+* **Retrieve and reconcile** multi-source financial datasets programmatically using `financial_quant` tools—combining CME deliverable basket data (`static_futures_data`), Treasury cash prices (`FEDInvest`), SOFR rates (`FredReader`), and futures settlement prices (`MASSIVEReader`)—while identifying and handling missing securities.
+
+**Arbitrage Pricing & Delivery Mechanics**
+* **Compute** the Total Invoice Price and Principal Invoice Price for eligible Treasury notes using futures settlement prices, conversion factors, and accrued interest across potential delivery dates.
+* **Calculate** Forward Cash Prices by combining dirty cash prices with the cost of carry (financing costs net of accrued coupon income) for both the first and last delivery dates.
+* **Evaluate** the short seller's delivery timing option using `timing_option` to determine whether early or late delivery minimizes Net Basis for each bond.
+
+**CTD Selection & Relative Value Analysis**
+* **Identify** the Cheapest-to-Deliver (CTD) note by comparing minimum Net Basis values across the entire eligible basket.
+* **Quantify** cash-and-carry arbitrage efficiency by computing the Implied Repo Rate and $\Delta^{min}_t$ for the CTD note relative to the benchmark SOFR rate.
+* **Compare** the risk-return profiles of the three lowest Net Basis candidates by calculating and interpreting their yield to maturity, duration, and convexity using `create_payoff_df` and `calc_bond_metrics_2d`.
+:::
+---
+
 
 ---
 
