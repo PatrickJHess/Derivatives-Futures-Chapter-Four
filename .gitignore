@@ -7,6 +7,7 @@ _build/
 __pycache__/
 .*
 *.env
+**/cache/
 credentials.json
 client_secrets.json
 deploy.sh
@@ -21,7 +22,6 @@ notebooks/*.json
 notebooks/cache/
 
 # Dynamically downloaded function markdown files
-FEDInvest.md
 FredReader.md
 MASSIVEReader.md
 calc_bond_metrics_2d.md
